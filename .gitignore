@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+
+# originais das fotos (pesados; os recortes publicados estão em assets/)
+*.heic
+*.HEIC

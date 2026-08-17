@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Ramon R — Jogo Aberto</title>
+<meta name="description" content="Grupo do Ramon R no Telegram: entradas ao vivo, sem corte e sem edição. Entrada gratuita.">
+<meta name="theme-color" content="#0a0a0b">
+
+<!-- =========================================================
+     AJUSTE AQUI antes de publicar
+     ---------------------------------------------------------
+     1) TELEGRAM  — já apontado para https://t.me/+yNgZNkxqG9c3Yzkx
+                    (aparece em 4 lugares: hero, VIP, CTA final, barra e rodapé)
+     2) GTM       — troque GTM-XXXXXXX pelo container do Ramon e descomente
+                    os dois blocos (o do <head> e o <noscript> do <body>)
+     3) INSTAGRAM — link comentado no rodapé; descomente com o @ real
+     4) NÚMEROS   — a seção "em números" está sem contagem de membros de
+                    propósito (não inventei número). Quando tiver o real,
+                    troque a célula marcada por:
+                    <div class="num"><b data-count="6700">0</b><span>membros no Telegram</span></div>
+                    O contador anima sozinho (script.js).
+     5) OG IMAGE  — atualize og:url quando souber o domínio final
+     ========================================================= -->
+
+<!-- Google Tag Manager
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-XXXXXXX');</script>
+End Google Tag Manager -->
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ramon R — Jogo Aberto">
+<meta property="og:description" content="Entradas ao vivo, sem corte e sem edição. Entre no grupo do Telegram.">
+<meta property="og:image" content="assets/og-ramon.jpg?v=2">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/hero-ramon-mobile.jpg?v=3"
+      imagesrcset="assets/hero-ramon-mobile.jpg?v=3 750w, assets/hero-ramon.jpg?v=3 1080w" imagesizes="480px">
+<link rel="stylesheet" href="styles.css">
+
+<!-- marca que o JS está ativo: sem isso o conteúdo nasce visível (nada de tela em branco) -->
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<!-- Google Tag Manager (noscript)
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXX"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+End Google Tag Manager (noscript) -->
+
+<!-- fundo fixo da coluna: é o que o efeito vidro desfoca -->
+<div class="bg" aria-hidden="true"></div>
+
+<div class="shell">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="topo">
+  <div class="hero-media">
+    <img src="assets/hero-ramon.jpg?v=3"
+         srcset="assets/hero-ramon-mobile.jpg?v=3 750w, assets/hero-ramon.jpg?v=3 1080w"
+         sizes="480px"
+         alt="Ramon R" fetchpriority="high">
+  </div>
+  <div class="hero-scrim" aria-hidden="true"></div>
+
+  <div class="wrap hero-in">
+    <span class="live-badge"><i class="dot"></i> ao vivo · grupo aberto</span>
+
+    <h1>RAMON R<br><span class="gold">JOGO ABERTO</span></h1>
+
+    <p class="hero-sub">
+      Eu sou o <strong>Ramon</strong>. No grupo você acompanha cada entrada
+      em tempo real — com acerto e com erro.
+    </p>
+
+    <div class="hero-btns">
+      <a class="btn btn-gold btn-lg" href="https://t.me/+yNgZNkxqG9c3Yzkx" target="_blank" rel="noopener" data-cta="hero-telegram">
+        <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+        Entrar no grupo grátis
+      </a>
+    </div>
+
+    <p class="hero-note">Entrada <strong>gratuita</strong> e acesso imediato.</p>
+  </div>
+</section>
+
+<!-- ================= TICKER ================= -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>RAMON R</span><i>/</i><span>AO VIVO</span><i>/</i><span>JOGO ABERTO</span><i>/</i><span>SEM EDIÇÃO</span><i>/</i><span>GRUPO VIP</span><i>/</i>
+    <span>RAMON R</span><i>/</i><span>AO VIVO</span><i>/</i><span>JOGO ABERTO</span><i>/</i><span>SEM EDIÇÃO</span><i>/</i><span>GRUPO VIP</span><i>/</i>
+  </div>
+</div>
+
+<!-- ================= ROLETA (animação) =================
+     Os números e as cores seguem a roda europeia real.
+     A esteira é montada pelo script.js; sem JS a seção some. -->
+<section class="reel-sec">
+  <div class="wrap">
+    <p class="eyebrow center">A mesa não para</p>
+    <div class="reel">
+      <div class="reel-track" id="reelTrack"></div>
+      <div class="reel-mark" aria-hidden="true"></div>
+    </div>
+    <p class="reel-note">Animação ilustrativa — não exibe resultados de uma mesa real.</p>
+  </div>
+</section>
+
+<!-- ================= NÚMEROS ================= -->
+<section class="sec num-sec">
+  <div class="wrap">
+    <p class="eyebrow center">O que você encontra lá dentro</p>
+    <div class="nums">
+      <div class="num hot"><b>Grátis</b><span>entrada no grupo</span></div>
+      <!-- TROCAR pela contagem real de membros quando tiver (ver bloco AJUSTE AQUI) -->
+      <div class="num"><b>Ao vivo</b><span>sem corte, sem edição</span></div>
+    </div>
+    <p class="fineprint">
+      Resultados passados não são promessa, garantia
+      ou previsão de ganhos futuros.
+    </p>
+  </div>
+</section>
+
+<!-- ================= COMO FUNCIONA ================= -->
+<section class="sec" id="como">
+  <div class="wrap">
+    <header class="sec-hd">
+      <p class="eyebrow">Como funciona</p>
+      <h2>Rotina, não <span class="gold">promessa</span></h2>
+    </header>
+
+    <ol class="steps">
+      <li>
+        <b>01</b>
+        <h3>Entre no grupo</h3>
+        <p>Gratuito e imediato. É lá que saem os avisos de cada transmissão.</p>
+      </li>
+      <li>
+        <b>02</b>
+        <h3>Acompanhe ao vivo</h3>
+        <p>Explico a leitura da mesa e a gestão de banca em tempo real, sem corte e sem edição.</p>
+      </li>
+      <li>
+        <b>03</b>
+        <h3>Suba pro VIP</h3>
+        <p>Quando quiser acompanhamento de perto, em sala reduzida.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= VIP ================= -->
+<section class="vip" id="vip">
+  <div class="vip-bg" aria-hidden="true"></div>
+
+  <div class="wrap vip-in">
+    <div class="vip-tx">
+      <p class="eyebrow gold">Grupo VIP</p>
+      <h2>Mais perto <span class="gold">da mesa</span></h2>
+      <p class="sec-sub">O grupo grátis é a porta de entrada. O VIP é a sala reduzida, com contato direto comigo.</p>
+      <ul class="checks">
+        <li>Número limitado de pessoas</li>
+        <li>Contato direto para dúvidas</li>
+        <li>Prioridade nos avisos antes da transmissão</li>
+      </ul>
+      <a class="btn btn-gold btn-lg" href="https://t.me/+yNgZNkxqG9c3Yzkx" target="_blank" rel="noopener" data-cta="vip">Quero saber do VIP</a>
+      <p class="fineprint">O acesso é combinado no Telegram, depois de entrar no grupo grátis.</p>
+    </div>
+
+    <aside class="vip-box">
+      <div class="vip-box-hd">
+        <span class="vip-tag">VIP</span>
+        <span class="vip-vagas"><i class="dot"></i> vagas limitadas</span>
+      </div>
+      <dl class="vip-rows">
+        <div><dt>Entrada no grupo</dt><dd>Grátis</dd></div>
+        <div><dt>Transmissões</dt><dd>Ao vivo</dd></div>
+        <div><dt>Sala VIP</dt><dd>Reduzida</dd></div>
+        <div><dt>Suporte</dt><dd>Direto</dd></div>
+      </dl>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <header class="sec-hd">
+      <p class="eyebrow">Dúvidas</p>
+      <h2>Antes de <span class="gold">entrar</span></h2>
+    </header>
+
+    <div class="faq">
+      <details><summary>Preciso pagar pra entrar no grupo?</summary><p>Não. O grupo do Telegram é gratuito e o acesso é imediato pelo link desta página. O VIP é separado e combinado depois, direto comigo.</p></details>
+      <details><summary>Como fico sabendo das transmissões?</summary><p>Todos os avisos saem no grupo do Telegram. Entre e ative as notificações para não perder.</p></details>
+      <details><summary>Vocês garantem lucro?</summary><p>Não, e desconfie de quem garantir. Envolve risco real de perda. O que ofereço é transparência: você vê minhas entradas ao vivo, com acerto e com erro.</p></details>
+      <details><summary>Qual a idade mínima?</summary><p>18 anos. Conteúdo destinado exclusivamente a maiores de idade.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="final">
+  <div class="wrap">
+    <span class="live-badge"><i class="dot"></i> vagas abertas</span>
+    <h2>O bonde <span class="gold">tá passando</span></h2>
+    <p>Entre no grupo e receba o aviso antes de cada transmissão.</p>
+    <a class="btn btn-gold btn-xl" href="https://t.me/+yNgZNkxqG9c3Yzkx" target="_blank" rel="noopener" data-cta="final">Entrar no grupo grátis</a>
+    <p class="final-sub">Entrada gratuita. Leva menos de 10 segundos.</p>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-links">
+        <a href="https://t.me/+yNgZNkxqG9c3Yzkx" target="_blank" rel="noopener">Telegram</a>
+        <!-- descomente com o @ real do Ramon:
+        <a href="https://www.instagram.com/SEU_INSTAGRAM" target="_blank" rel="noopener">Instagram</a>
+        -->
+      </div>
+    </div>
+
+    <div class="legal">
+      <p><strong>+18.</strong> Conteúdo destinado exclusivamente a maiores de 18 anos.</p>
+      <p>Jogos de azar envolvem risco real de perda financeira. Jogue com responsabilidade e aposte apenas o que você pode perder. Este conteúdo é informativo e de entretenimento, não constitui recomendação financeira nem garantia de resultado.</p>
+      <p>Se o jogo deixou de ser diversão, procure ajuda: <a href="https://jogadoresanonimos.com.br" target="_blank" rel="noopener">Jogadores Anônimos Brasil</a> · CVV <strong>188</strong> (24h, gratuito).</p>
+    </div>
+
+    <p class="copy">© <span id="ano">2026</span> Ramon R. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+</div><!-- /.shell -->
+
+<!-- ================= BARRA FIXA MOBILE ================= -->
+<div class="bar">
+  <a class="btn btn-gold" href="https://t.me/+yNgZNkxqG9c3Yzkx" target="_blank" rel="noopener" data-cta="barra-mobile">
+    <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+    Entrar no grupo grátis
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
